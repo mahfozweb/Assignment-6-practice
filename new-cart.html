@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Tailwind + Daisy UI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--style.CSS -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- font.css -->
+    <link rel="stylesheet" href="./styles/font.css" />
+    <!-- Inter font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+<body>
+      <h1 class="flex justify-center items-center pt-10 font-bold text-3xl">All Trees</h1>
+      <section   id="spinner" class="flex justify-center items-center py-3 hidden ">
+       <span class="loading loading-bars loading-xl  "></span>
+      </section>
+    <section class="w-11/12  mx-auto pt-10">
+        <div class="main grid grid-cols-12">
+            
+            <div  class="left  col-span-2 border-2 ">
+            <button class="font-bold text-2xl text-left ">All Categories</button>
+            <div id = "categories-container">
+                
+            </div>
+            </div>
+            <div class="center col-span-8 border-2 border-yellow-400">
+            <div  id="cart-container" class="grid grid-cols-3 gap-5 p-3 " >
+                <!-- modal -->
+                 
+              
+            </div>
+
+            </div>
+            <div class="right col-span-2 border-2 border-green-300">
+                <h1 class="font-bold text-2xl text-blue-300 mb-2">Add Cart</h1>
+                <div id="cart_add" >
+                    
+                    
+
+                </div>
+                <div class="font-bold text-2xl">Total <span id="total-calculation">0</span></div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+
+
+    <!-- collect -->
+     
+    <!-- <section class="w-11/12 mx-auto pt-10">
+  <div class="main grid grid-cols-12 gap-5">
+   
+    <div class="left col-span-2 border-2 sticky top-10 self-start h-fit">
+      <button class="font-bold text-2xl text-left">All Categories</button>
+      <div id="categories-container"></div>
+    </div>
+
+    <div class="center col-span-8 border-2 border-yellow-400">
+      <div id="cart-container" class="grid grid-cols-3 gap-5 p-3">
+      
+      </div>
+    </div>
+
+ 
+    <div class="right col-span-2 border-2 border-green-300"></div>
+  </div>
+</section> -->
+<!-- Open the modal using ID.showModal() method -->
+<!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+<dialog id="plant_modal" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+    <div id="modal_container"></div>
+  
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+
+
+
+
+    <script src="./new-cart.js"></script>
+</body>
+</html>
